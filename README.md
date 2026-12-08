@@ -1,1 +1,0 @@
-# Personalizaci-n-de-Sneakers
